@@ -1,0 +1,1 @@
+Left motor: flexion(+), extension(-)
